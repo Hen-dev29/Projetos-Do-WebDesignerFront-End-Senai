@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 22</title>
+    <script src="JS/script.js"></script>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <!--Topo-->
+    <div class="container-fluid bgTopo">
+        <h1>Aula 22 - Lógicas Condicionais</h1>
+    </div>
+
+    <!--Conteúdo-->
+    <div class="container">
+        <!--Primeira Linha-->
+        <div class="row">
+            <div class="col">
+                <h2>Melhor Combustível</h2>
+                <form action="">
+                    <label for="alcool">Alcool:</label>
+                    <input type="number" name="alc" id="alcool" placeholder="R$ - ">
+                    <br>
+                    <label for="gasolina">Gasolina:</label>
+                    <input type="number" name="gas" id="gasolina" placeholder="R$ - ">
+                    <br>
+                    <hr>
+                    <input type="button" value="Verificar" onclick="melhorComb(alc.value,gas.value)">
+                    <input type="reset" value="Limpar">
+                    <br>
+                    <hr>
+                    <label for="">Melhor Opção:</label>
+                    <input type="text" name="" id="combustivel" readonly>
+                </form>
+            </div>
+            <div class="col">
+                <h2>Sistema de Pagamento Bancário</h2>
+                <form action="">
+                    <label for="">Valor do Boleto:</label>
+                    <input type="number" name="boleto" id="" placeholder="R$ - ">
+                    <hr>
+                    <label for="">Data de Pagamento:</label>
+                    <input type="date" name="dataP" id="">
+                    <br>
+                    <label for="">Data de Vencimento:</label>
+                    <input type="date" name="dataV" id="">
+                    <br>
+                    <input type="button" value="Calcular Boleto"
+                        onclick="calcBoleto(boleto.value,dataP.value,dataV.value)">
+                    <input type="reset" value="Limpar">
+                    <hr>
+                    <label for="">Valor a Pagar:</label>
+                    <input type="number" name="" id="valorBoleto" readonly placeholder="R$ - ">
+                </form>
+            </div>
+        </div>
+
+        <!--Segunda Linha-->
+        <div class="row">
+            <div class="col">
+                <h2>Dia da Semana</h2>
+                <form action="">
+                    <label for="">Escolha um Número</label>
+                    <input type="number" name="dia" id="">
+                    <br>
+                    <input type="button" value="Verificar Dia" onclick="verDia(dia.value)">
+                    <br>
+                    <label for="">Dia Escolhido:</label>
+                    <input type="text" name="" id="diasemana" readonly>
+                </form>
+            </div>
+                <div class="col">
+                    <h2>Dia da Semana 2</h2>
+                    <form action="">
+                        <label for="">Escolha um Número</label>
+                        <input type="number" name="dia2" id="">
+                        <br>
+                        <input type="button" value="Verificar Dia" onclick="verDia2(dia2.value)">
+                        <br>
+                        <label for="">Dia Escolhido:</label>
+                        <input type="text" name="" id="diasemana2" readonly>
+                    </form>
+                </div>
+            </div>
+            <div class="col">
+                <div class="row">
+                    <div class="col">
+                        <h2>Vaga de Emprego:</h2>
+                        <form action="">
+                            <label for="">Nome do Candidato:</label>
+                            <input type="text" name="nome" id="" placeholder="Fulano da Silva">
+                            <br>
+                            <label for="">Idade:</label>
+                            <input type="number" name="idade" id="" placeholder="XX anos">
+                            <br>
+                            <label for="">Formação:</label>
+                            <input type="text" name="forma" id="">
+                            <br>
+                            <label for="">Nivel Inglês:</label>
+                            <input type="text" name="ingles" id="">
+                            <br>
+                            <input type="button" value="Avaliar"
+                                onclick="triagem(nome.value, idade.value, forma.value, ingles.value)">
+                            <input type="reset" value="Limpar">
+                            <br>
+                            <label for="">Situação:</label>
+                            <input type="text" name="" id="resposta" readonly>
+                        </form>
+                    </div>
+            </div>
+        </div>
+
+        <!--quarta linha-->
+        <div class="row">
+            <div class="col">
+                <h2>Calculadora IMC:</h2>
+                <form action="">
+                    <label for="peso">Peso:</label>
+                    <input type="number" name="peso" id="peso" placeholder="Kg" step="0.1" min="0">
+                    <br>
+                    <label for="altura">Altura:</label>
+                    <input type="number" name="altura" id="altura" placeholder="mts" step="0.01" min="0">
+                    <br>
+                    <input type="button" value="IMC" onclick="calcularIMC()">
+                    <input type="reset" value="LIMPAR">
+                    <br>
+                    <label for="imc">IMC:</label>
+                    <input type="number" name="imc" id="imc" readonly>
+                    <br>
+                    <label for="situacao">Situação:</label>
+                    <input type="text" name="situacao" id="situacao" readon ly>
+                </form>
+            </div>
+        </div>
+        <div class="col">
+            <h2>Calculadora de Salário:</h2>
+            <form action="">
+                <label for="">Nome do Funcionário:</label>
+                <input type="text" name="nome">
+                <br>
+                <label for="">Cargo:</label>
+                <input type="text" name="cargo" id="">
+                <br>
+                <label for="">Dependentes:</label>
+                <input type="number" name="dep" id="" placeholder="qtd">
+                <br>
+                <label for="">Salário Bruto:</label>
+                <input type="number" name="salB" id="" placeholder="R$ - ">
+                <hr>
+                <input type="button" value="CALCULAR" onclick="calSalario()"><input type="reset"
+                    value="Limpar Dados"><br>
+                <hr>
+                <label for="">Vale Transporte:</label>
+                <input type="number" name="" id="vt" placeholder="VT (6%)">
+                <br>
+                <label for="">Vale Alimentação:</label>
+                <input type="number" name="" id="va" placeholder="VA (3,8%)">
+                <br>
+                <label for="">Plano de Saúde:</label>
+                <input type="number" name="" id="saude" placeholder="R$187,90 (p/Pessoa)">
+                <br>
+                <label for="">INSS:</label>
+                <input type="number" name="" id="inss" placeholder="INSS (tabela 2025)">
+                <br>
+                <label for="">IRRF:</label>
+                <input type="number" name="" id="irrf" placeholder="IRRF (tabela 2025)">
+                <hr>
+                <label for="">Total de Descontos:</label>
+                <input type="number" name="" id="totalDesc" placeholder="R$ - ">
+                <br>
+                <hr>
+                <label for="">Salário Líquido:</label>
+                <input type="number" name="" id="salLiq" placeholder="R$ - ">
+                <br>
+            </form>
+        </div>
+        
+    </div>
+    </div>
+    <!--Rodapé-->
+    <div class="container-fluid bgRodape">
+        <p>Copyrights © 2025.</p>
+        <a href="">Criado por Sallix Design for WEB</a>
+    </div>
+</body>
+
+</html>

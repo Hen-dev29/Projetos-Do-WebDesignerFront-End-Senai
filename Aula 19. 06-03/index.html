@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript-Aula 19</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="JS/script.js"></script>
+</head>
+<body>
+<!--Topo da pagina-->
+<div class="container-fluid bgcor1">
+    <h1>Java script</h1>
+</div>
+<!--Conteudo-->
+<div class="container bgcor3">
+<div class="row">
+    <div class="col">
+        <h2>Primero Exemplo de JS</h2>
+        <script>
+           // window.alert("BORA ESTUDAR")
+        </script>
+    </div>
+    <div class="col">
+        <H2>segundo exemplo de JS</H2>
+        <script>
+          //  var nome=window.prompt("informe o seu nome:");
+            //    window.alert("Bem vindo,"+nome)
+        </script>
+    </div>
+    <div class="col">
+        <h2>Terceiro Exemplo de JS</h2>
+        <script>
+           /*0 var valor1=0
+            var valor2=0
+            valor1=parseInt (window.prompt("digite o primeiro valor: "))
+            valor2=window.prompt("digite o primeiro valor: ")
+            window.alert("o total é:"+ (valor1+parseInt(valor2)))*/
+        </script>
+    </div>
+</div>
+<div class="row">
+    <div class="col">
+        <fieldset>
+       <form action="">
+            <label for="">Digite o Valor a ser Calculado</label>
+            <input type="number" name="valor" id="" min="0" max="100" placeholder="Digite" >
+            <br>
+            <input type="button" value="CALCULAR" onclick="calcularArea(valor.value)">
+            <br>
+            <input type="reset" value="LIMPAR">
+        </form>
+    </fieldset>
+    </div>
+    <div class="col">
+        <fieldset>
+            <h2>Calculador Basica</h2>
+            <form action="">
+                <label for="">Valor 1:</label>
+                <input type="number" name="v1" >
+                <br>
+                <label for="">Valor 2:</label>
+                <input type="number" name="v2">
+                <br>
+                <input type="button" value="+" onclick="somar(v1.value,v2.value)">
+                <input type="button" value="-" onclick="substrair(v1.value,v2.value)"> 
+                <input type="button" value="*" onclick="mutiplicar(v1.value,v2.value)">
+                <input type="button" value="/" onclick="divisao(v1.value,v2.value)">
+                <br>
+                <input type="reset" value="LIMPAR">
+            </form>
+        </fieldset>
+    </div>
+    <div class="col">
+        <form action="">
+        <fieldset>
+            <form action="">
+            <h2>Boletim Escolar Web-Frontend</h2>
+            <label for="">1bim.:</label>
+            <input type="number" name="n1" id="" placeholder="nota1" min="0" max="10">
+            <br>
+            <label for="">2bim.:</label>
+            <input type="number" name="n2" id="" placeholder="nota2" min="0" max="10">
+            <br>
+            <label for="">3bim.:</label>
+            <input type="number" name="n3" id="" placeholder="nota3" min="0" max="10">
+            <br>
+            <label for="">4bim.:</label>
+            <input type="number" name="n4" id="" placeholder="nota4" min="0" max="10">
+            <br>
+            <input type="button" value="MÉDIA FINAL" onclick="calcularmedia(n1.value,n2.value,n3.value,n4.value)">
+            <input type="submit" value="LIMPAR NOTAS">
+            <br>
+            <label for="">Média Final</label>
+            <input type="number" name="" id="media" readonly>
+            <br>
+            <label for="">Situaçao do Aluno</label>
+            <input type="text" name="" id="resultado" readonly>
+        </fieldset>
+    </form>
+    </div>
+</div>  
+<div class="row">
+    <div class="col">
+        <h2>Perímetro de um Quadrado/Retângulo</h2>
+        <fieldset>
+            <form action="">
+                <label for="largura">Largura</label>
+                <input type="number" name="largura" id="larga">
+                <br>
+                <label for="altura">Altura</label>
+                <input type="number" name="altura" id="altu">
+                <br>
+                <input type="button" value="Perímetro"
+                    onclick="calcularPer(altu.value,larga.value)">
+                <input type="reset" value="Limpar">
+                <br>
+                <label for="perimetro">Perímetro do Quadrado/Retângulo</label>
+                <input type="number" name="perimetro" id="perimetro" readonly>
+            </form>
+        </fieldset>
+    </div>
+    <div class="col">
+        <h1>Calcular o volume da caixa</h1>
+        <fieldset>
+            <form action="">
+                <label for="largura">Largura</label>
+                <input type="number" name="largura" id="larga">
+                <br>
+                <label for="altura">Altura</label>
+                <input type="number" name="altura" id="altu">
+                <br>
+                <label for="profundidade">Profundidade</label>
+                <input type="number" name="profundidade" id="profu">
+                <br>
+                <input type="button" value="Calcular Volume"
+                    onclick="calcularCaixa(larga.value,altu.value,profu.value)">
+                <input type="reset" value="Limpar">
+                <br>
+                <label for="volume">Valor total </label>
+                <input type="number" name="volume" id="volume" readonly>
+            </form>
+        </fieldset>
+    </div>
+
+
+    <div class="col">
+        <h1>Calcular o volume do cilindro</h1>
+        <fieldset>
+            <form action="">
+                <label for="raio">Raio</label>
+                <input type="number" name="raio" id="rai">
+                <br>
+                <label for="altura">Altura</label>
+                <input type="number" name="altura" id="altu">
+                <br>
+                <input type="button" value="Calcular Volume"
+                    onclick="calcularVolume(altu.value,rai.value)">
+                <input type="reset" value="Limpar">
+                <br>
+                <label for="cilindro">Valor total </label>
+                <input type="number" name="cilindro" id="cilindro" readonly>
+            </form>
+        </fieldset>
+    </div>
+</div>
+
+<!--Rodape-->
+<div class="container-fluid bgcor2">
+    <h1>Aula 19 - JS</h1>
+    <p>Criado por: <a href="">Hen Desing for Web</a></p>
+    <p>Copyrights © 2025</p>
+</div>
+</body>

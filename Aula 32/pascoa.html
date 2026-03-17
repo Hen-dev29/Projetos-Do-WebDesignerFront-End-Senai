@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/pascoa.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.min.js"
+    integrity="sha384-VQqxDN0EQCkWoxt/0vsQvZswzTHUVOImccYmSyhJTp7kGtPed0Qcx8rK9h9YEgx+"
+    crossorigin="anonymous"></script>
+    
+</head>
+<script>
+  window.onload = function() {
+      const nome = localStorage.getItem('nome');
+      const sexo = localStorage.getItem('sexo');
+     var cor;
+      if (sexo =='Masculino') {
+          cor = '#00BFFF';
+      } else{
+          cor = '#FFB6C1';
+      }
+      document.getElementById('corpo').style.backgroundColor=cor;
+      document.getElementById('titulo').textContent="Bem Vindo, "+nome;
+  }
+</script>
+<body>
+  <nav class="navbar navbar-expand-lg bg-success tamanho">
+    <div class="container-fluid ">
+      <a class="navbar-brand" href="#"> <img src="img/10931793-removebg-preview.png" class="img1" alt=""></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse " id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#a">Oque é a Pascoa ?</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#b">Quando se comemora?</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#c">Pascoa nos dias de hoje?</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true"></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="container">
+    <section id="a">
+    <div class="row">
+      <div class="col">
+      <center><h1>Oque é a Pascoa</h1></center>
+        <p>
+          A Páscoa é uma data comemorativa muito importante, principalmente para os cristãos, pois celebra a
+          ressurreição de Jesus Cristo, que aconteceu três dias após sua morte na cruz. Esse momento representa a
+          vitória da vida sobre a morte e traz uma mensagem de esperança, amor e renovação.
+          <br>
+          Mas a Páscoa não é apenas um evento religioso. Ela também é marcada por tradições culturais, como o coelho da
+          Páscoa, os ovos de chocolate e o costume de reunir a família para celebrar. Todos esses símbolos representam
+          vida nova, fertilidade e alegria.
+          <br>
+          A origem da Páscoa vem do hebraico Pessach, que significa “passagem”. Para os judeus, essa passagem simboliza
+          a libertação do povo de Israel da escravidão no Egito. Já para os cristãos, é a passagem de Jesus da morte
+          para a vida, oferecendo salvação a toda a humanidade.
+          <br>
+          A Páscoa é celebrada todos os anos, em um domingo, entre os meses de março e abril — sempre após a primeira
+          lua cheia do outono (no hemisfério sul). Em 2025, ela será comemorada no dia 20 de abril.
+          <br>
+          Mais do que chocolates e presentes, a Páscoa é um tempo de reflexão, renovação espiritual e união entre as
+          pessoas.
+        </p>
+      </div>
+      <div class="col"><img src="img/ai-generated-8644732_1280.jpg" class="rounded-5" alt=""></div>
+    </div>
+  </section>
+  
+
+
+  <section id="b">
+    <div class="row">
+      <div class="col">
+        <h1>
+          Quando Se comemora?
+        </h1>
+        <p>
+          As datas que foram estabelecidas para a celebração da Páscoa cristã e da Páscoa judaica seguem critérios
+          diferentes. A Pessach possui uma data fixa no calendário judaico, e o dia e o mês foram estabelecidos pelo
+          próprio Deus, segundo os textos bíblicos. Até hoje, os judeus seguem esse critério para a celebração da
+          Páscoa.
+          <br>
+          O sistema que é usado pelos cristãos para determinar a data da Páscoa é bem mais complexo que o utilizado
+          pelos judeus. Além disso, diferentemente dos judeus, a celebração da Páscoa cristã possui uma data móvel, que
+          pode variar entre os meses de março e abril. Quem estabeleceu esse critério foi a Igreja Católica ainda no
+          século IV, durante o primeiro Concílio de Niceia.
+        </p>
+      </div>
+      <div class="col">
+        <img src="/img/ai-generated-8448318_1280.png" alt="" class="img2 rounded-pill">
+      </div>
+    </div>
+  </section>
+  
+
+
+  <section id="c">
+    <div class="row">
+      <div class="col">
+    <h1>Pascoa nos dia de hoje?</h1>
+        <p>
+          A Páscoa, nos dias de hoje, é uma mistura de tradição religiosa, encontro em família e muito chocolate. Pra
+          muita gente, ainda tem um significado espiritual forte, lembrando a ressurreição de Jesus e o sentido de
+          renovação, fé e esperança. Mas a real é que, com o tempo, a data também ganhou um lado mais comercial e
+          festivo.
+          <br>
+          Hoje, a gente vê supermercado cheio de ovos pendurados, memes de coelhinho na internet e aquele almoço
+          especial rolando no domingo. Tem quem aproveita pra refletir, perdoar e recomeçar. Tem quem só quer mesmo
+          aproveitar os doces e o feriado.
+          <br>
+          A verdade é que a Páscoa virou um momento de união. Seja pela fé, pela tradição ou pelo chocolate, é uma época
+          que convida a gente a se conectar — com a família, com os outros e com a gente mesmo.
+
+
+        </p>
+      </div>
+      <div class="col">
+        <img src="img/easter-4143537_640.jpg" class="rounded-circle" alt="">
+      </div>
+    </div>
+  </section>
+  </div>
+  <div class="container-fluid bg-success">
+      <div class="row">
+          <div class="col">
+            <img src="img/10931793-removebg-preview.png" class="img1" alt="">
+          </div>
+          <div class="col">
+
+          </div>
+          <div class="col">
+            <p>todos os direitos reservados © 2025.</p>
+            <p>criado por: <a href="">EVE Design for Web</a></p>
+          </div>
+      </div>
+  </div>
+  </div>
+</body>
+
+</html>

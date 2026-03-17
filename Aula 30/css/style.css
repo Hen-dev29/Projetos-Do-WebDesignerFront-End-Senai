@@ -1,0 +1,17 @@
+.container-fluid{
+    width: 100%;
+    background-color: cadetblue;
+    color: white;
+    padding: 40px;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+.row{
+    display: flex;
+
+}
+.col{
+    flex:1;
+}

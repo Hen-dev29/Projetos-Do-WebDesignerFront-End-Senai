@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+* {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+.bg1{
+    background-image: url(../img/bank-notes-941246_640.jpg);
+    height: 400px;
+}
+.bg2{
+    background-image: url(../img/nick-pampoukidis-t-UV1rZqPuY-unsplash.jpg);
+    height: 350px;
+    
+}
+.bg4{
+    background-image: url(/img/dmytro-demidko-eBWzFKahEaU-unsplash.jpg);
+}
+.rodape{
+   
+    text-align: center;
+    display: flex;
+    width: 100%;
+    color: aliceblue;     
+    background-color: rgb(39, 37, 37);
+}
+.texto{
+    color: white;
+    text-align: center;
+}
+.alt{
+    margin-top: 150px;
+    margin-bottom: 150px;
+}

@@ -1,0 +1,40 @@
+html,body{
+    height: 100%;
+    padding: 0;
+    margin: 0;
+}
+*{
+    box-sizing: border-box;
+    font-family: verdana;
+}
+.container-fluid{
+    width: 100%;
+    height: 30%;
+    padding: 40px;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+}
+.row{
+    display: flex;
+}
+.col{
+    flex:1;
+    padding: 20px;
+}
+ 
+.bgcor1{
+    background-color: brown;
+    color: white;
+}
+ 
+.bgcor2{
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+}
+.bgcor3{
+background-color: antiquewhite;
+}

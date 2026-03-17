@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!--CSS Local-->
+    <style>
+        html,body{
+            padding: 0;  /*espaço dentro do objeto*/
+            margin: 0;  /*espaço fora do objeto*/
+            height:100%;  /*configurando altura a partir do HTML*/
+        }
+        body{
+            background-image: url(img/flor.jpg);
+        }
+        header{
+            background-color: rgb(0, 0, 0);
+            width: 100%;
+            height: 25%;
+            padding: 40px;
+            color: white;
+            display: flex;
+            justify-content:space-between; /*alinhamento horizontal*/
+            align-items: center ; /*alinhamento vertical*/
+        }
+     a{
+        color: white;
+        text-decoration: dashed
+        ;
+     }
+       header ul{
+            display: flex;
+            list-style-type: none;
+        }
+        a:hover{
+            color: red;
+        }
+        header ul li{
+            margin-right: 10px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 16px;
+        }
+        main{
+            background-color: cornsilk;
+            width: 80%;
+            padding: 40px;
+            margin: 0 auto;
+        }
+        footer{
+            background-color: black;
+            color: white;
+            width: 100%;
+            height: 10%;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 5</title>
+</head>
+<body>
+    <!--cabeçalho da página-->
+    <header img src="img/Web-Design.jpg">
+        <h1>Web Desing</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>   
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contatos</a></li>
+        </ul>
+    </header>
+    <!--conteúdo da página-->
+    <main>
+        <!--home-->
+        <section id="home"> 
+            <p>
+               Home
+            </p>
+        </section>
+        <!--sobre-->
+        <section id="sobre">
+            <p>
+            
+
+Descrição:
+
+A Web Design é uma agência moderna e inovadora dedicada a criar experiências digitais excepcionais. Especializada em projetar e desenvolver soluções online personalizadas, nossa missão é transformar a presença digital de nossos clientes, criando sites que sejam não apenas visualmente impactantes, mas também intuitivos, funcionais e otimizados para o sucesso.
+
+Serviços:
+
+Desenvolvimento de Sites Responsivos: Criamos sites que se adaptam perfeitamente a qualquer dispositivo, garantindo uma experiência de usuário fluida e sem interrupções.
+Design Personalizado: Cada projeto é único. Nosso time de designers trabalha lado a lado com os clientes para criar interfaces personalizadas que refletem a identidade e os valores da marca.
+Desenvolvimento de E-commerce: Oferecemos soluções completas para lojas virtuais, com sistemas de pagamento integrados, gerenciamento de estoque e funcionalidades que proporcionam uma experiência de compra simplificada.
+Otimização para SEO: Garantimos que seu site seja facilmente encontrado pelos motores de busca, implementando práticas de SEO eficazes.
+Manutenção e Suporte: Oferecemos pacotes de manutenção contínua para garantir que seu site esteja sempre funcionando da melhor forma possível, com atualizações e melhorias regulares.
+Na Web Design, acreditamos que um site bem projetado é essencial para o sucesso de qualquer negócio. Nossa equipe altamente qualificada se dedica a entregar soluções que não só atendem às necessidades de nossos clientes, mas também proporcionam resultados tangíveis e duradouros. Seja você uma startup em busca de uma identidade online ou uma empresa consolidada que deseja modernizar seu site, estamos aqui para ajudar a levar sua presença digital para o próximo nível.
+
+
+            </p>
+        </section>
+        <!--contatos-->
+        <section id="contato">
+            <p>
+                Telefone:4422-1234
+                Whatszap:11 9334-2342
+            
+            </p>
+        </section>
+    </main>
+    <!--rodapé da página-->
+    <footer>
+        <p>Copyright © 2025. | Criado e Desenvolvido por: <a href="https://minhaweb.com">EVE Design for Web</a></p>
+    </footer>   
+</body>
+</html>

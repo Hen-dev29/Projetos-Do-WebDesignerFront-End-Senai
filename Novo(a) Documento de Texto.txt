@@ -1,0 +1,12 @@
+<script>
+        //Verificar se o cookie foi aceito anteriormente
+        window.onload = function(){
+            if(localStorage.getItem9("cookiesAceitos") === "true"){
+                document.getElementById("cookieBanner").classList.add("hidden")
+            }
+        }
+        function aceitarCookies(){
+            localStorage("cookiesAceitos", "true")
+            document.getElementById("cookieBanner").classList.add("hidden")
+        }
+    </script>

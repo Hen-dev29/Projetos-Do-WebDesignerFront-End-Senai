@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco JS</title>
+    <!--CSS-->
+    <link rel="stylesheet" href="css/style.css">
+    <!--javascript-->
+    <script src="js/banco.js"></script>
+</head>
+
+<body>
+    <!--Topo Página-->
+    <div class="container-fluid bgCor1">
+        <h1>Banco Ianes</h1>
+    </div>
+
+    <!--Topo Página-->
+    <div class="container bgCor3">
+        <div class="row">
+            <div class="col">
+                <h2>Banco Ianes</h2>
+                <fieldset>
+                    <form action="">
+                        <label for="">Agência:</label>
+                        <input type="text" name="ag" id=""><br>
+                        <label for="">Conta Corrente:</label>
+                        <input type="text" name="cc" id=""><br>
+                        <input type="button" value="ENTRAR" onclick="logarBanco(ag.value,cc.value)">
+                        <hr>
+                        <label for="">Nome Cliente:</label>
+                        <input type="text" id="cliente" readonly>
+                        <br>
+                        <label for="">Saldo R$:</label>
+                        <input type="number" id="saldo" name="saldo" readonly placeholder="R$ - ">
+                        <hr>
+                        <label for="">Valor R$:</label>
+                        <input type="number" name="valor" id="">
+                        <input type="button" value="DEPOSITAR" onclick="depositar(valor.value)">
+                        <input type="button" value="SAQUE" onclick="sacar(valor.value)">
+                        <input type="number" name="" id="saldoAtual" readonly placeholder="R$ - ">
+                    </form>
+                </fieldset>
+            </div>
+            <div class="col">
+
+            </div>
+        </div>
+    </div>
+
+    <!--Topo Página-->
+    <div class="container-fluid bgCor2">
+        <div class="row">
+            <div class="col">
+                <h3>Banco Ianes</h3>
+            </div>
+            <div class="col">
+                <p>All Rights Reserved © 2025.</p>
+            </div>
+            <div class="col">
+                <p>Created by: <a href="">EVE Design for Web <img src="img/logoNovo3.png" class="logoEve"></a></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,80 @@
+html,body{
+    padding: 0;
+    margin: 0;
+    height: 100%;
+}
+*{
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.row{
+    display: flex;
+}
+.col{
+    flex: 1;
+    padding: 25px;
+}
+.container-fluid{
+    width: 100%;
+    height: 25%;
+    background-color: lightcoral;
+    color: white;
+    padding: 30px;
+}
+.container{
+    width: 80%;
+    margin:0 auto;
+    background-color: antiquewhite;
+    padding: 30px;
+}
+.img-fluid{
+    width: 100%;
+    
+}
+.col1{
+    width: 20%;
+    padding: 20px;
+}
+
+
+.col2{
+    width: 25%;
+    padding: 20px;
+}
+.col3{
+    width: 30%;
+    padding: 20px;
+}
+.col4{
+    width: 40%;
+    padding: 20px;
+}
+.col5{
+    width: 50%;
+    padding: 20px;
+}
+.col6{
+    width: 60;
+    padding: 20px;
+}
+/* Media Quereis*/
+@media(max-width:600px){
+   .container-fluid{
+    background-color: crimson;
+    text-align: center;
+    color: goldenrod;
+ }
+   .row{
+    display: block;
+   }
+
+}
+
+@media (min-width:601px) and (max-width:1200px){
+    .row{
+        display: block;
+    }
+}
+
+
+

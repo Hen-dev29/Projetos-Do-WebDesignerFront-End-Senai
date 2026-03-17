@@ -1,0 +1,89 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Diplomata&family=Great+Vibes&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Slabo+27px&family=Smooch+Sans:wght@100..900&display=swap');
+
+html,body{
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #778899;
+}
+
+
+*{
+  box-sizing: border-box;
+
+}
+
+a{
+  text-decoration: none;
+  color: #191970;
+}
+
+a:hover{
+  color: aliceblue;
+}
+
+.container-fluid{
+  width: 100%;
+  padding: 30px;
+
+}
+
+.container{
+  width: 80%;
+  margin:  0 auto;
+  padding: 30px;
+}
+.row{
+  display: flex;
+
+}
+.col{
+  -ms-flex-align: baseline;
+  padding: 25px;
+}
+
+
+.corMenu{
+  background-color: #363636;
+}
+
+.corRodape{
+  background-color: #363636;
+}
+
+.fontMenu{
+  font-family: "Smooch Sans", serif;
+  font-optical-sizing: auto;
+  font-weight: auto;
+  font-style: normal;
+}
+ 
+
+.img{
+  height: 100%;
+}
+
+.anton {
+  font-family: "Anton", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.img1{
+  width: 500px;
+ height: auto;
+}
+
+.img2 {
+  width: 500px;
+  height: 200px;
+}
+
+.logo{ 
+  font-size: xx-large;
+}
+.slabo {
+  font-family: "Slabo 27px", serif;
+  font-weight: 400;
+  font-style: normal;
+}
